@@ -1,0 +1,6 @@
+# Fab listing draft - DO NOT PUBLISH before the kit is imported, cleaned and tested in UE 5.9 (UNRESOLVED_BLOCKERS.md item 1)
+**Title:** NPC Character Pack - 12 Rigged Humans with Animations
+**Short description:** Twelve rigged human NPCs (civilians, police, security, construction, mechanic, shopkeeper, delivery, doctor, nurse, business, street vendor) with seven animations each, LODs, PBR materials, character Blueprints and a showcase plus animation-gallery level.
+**Technical details (complete after testing):** Characters: 12. Skeleton: custom 60-bone humanoid with Epic-style IK helper bones (not the Epic skeleton). Animations per character: Idle, Walk, Run, TurnLeft90, TurnRight90, Interact, Jump (in place). Triangle-equivalents LOD0: 22,058-31,461; LOD1-3 supplied. Textures up to 2048 px; 2 master materials + instances (ORM packed). Supported engine: 5.9 (**tested: no - change only after testing**). Platform: Windows. No Nanite/Lumen/VSM required. No facial rig; closed mouth.
+**Tags:** npc, character, human, rigged, animated, police, security, doctor, nurse, worker, civilian
+**Disclosure:** answer Fab's "Created with AI" question truthfully (AI-assisted production). Base assets: CC0 MakeHuman community assets.

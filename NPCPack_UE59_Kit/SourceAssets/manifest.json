@@ -1,0 +1,1232 @@
+{
+ "Businessman": {
+  "mesh": "Businessman/SK_Businessman.fbx",
+  "lods": [
+   "Businessman/SK_Businessman_LOD1.fbx",
+   "Businessman/SK_Businessman_LOD2.fbx",
+   "Businessman/SK_Businessman_LOD3.fbx"
+  ],
+  "animations": [
+   "A_Businessman_Idle.fbx",
+   "A_Businessman_Interact.fbx",
+   "A_Businessman_Jump.fbx",
+   "A_Businessman_Run.fbx",
+   "A_Businessman_TurnLeft90.fbx",
+   "A_Businessman_TurnRight90.fbx",
+   "A_Businessman_Walk.fbx"
+  ],
+  "materials": {
+   "M_Businessman_acc": {
+    "base": "M_Businessman_acc_BaseColor.png",
+    "normal": "M_Businessman_acc_Normal_OpenGL.png",
+    "orm": "M_Businessman_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_Businessman_Eyebrows": {
+    "base": "M_Businessman_Eyebrows_BaseColor.png",
+    "normal": "M_Businessman_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_Businessman_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Businessman_Eyelashes": {
+    "base": "M_Businessman_Eyelashes_BaseColor.png",
+    "normal": "M_Businessman_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_Businessman_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Businessman_eyes": {
+    "base": "M_Businessman_eyes_BaseColor.png",
+    "normal": "M_Businessman_eyes_Normal_OpenGL.png",
+    "orm": "M_Businessman_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_Businessman_hair": {
+    "base": "M_Businessman_hair_BaseColor.png",
+    "normal": "M_Businessman_hair_Normal_OpenGL.png",
+    "orm": "M_Businessman_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_Businessman_male_elegantsuit01": {
+    "base": "M_Businessman_male_elegantsuit01_BaseColor.png",
+    "normal": "M_Businessman_male_elegantsuit01_Normal_OpenGL.png",
+    "orm": "M_Businessman_male_elegantsuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_Businessman_shoes03": {
+    "base": "M_Businessman_shoes03_BaseColor.png",
+    "normal": "M_Businessman_shoes03_Normal_OpenGL.png",
+    "orm": "M_Businessman_shoes03_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_Businessman_skin": {
+    "base": "M_Businessman_skin_BaseColor.png",
+    "normal": "M_Businessman_skin_Normal_OpenGL.png",
+    "orm": "M_Businessman_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 29732,
+   "LOD1": 14866,
+   "LOD2": 7432,
+   "LOD3": 2972
+  },
+  "speeds_cm_s": {
+   "Walk": 201.8,
+   "Run": 498.9
+  }
+ },
+ "ConstructionWorker": {
+  "mesh": "ConstructionWorker/SK_ConstructionWorker.fbx",
+  "lods": [
+   "ConstructionWorker/SK_ConstructionWorker_LOD1.fbx",
+   "ConstructionWorker/SK_ConstructionWorker_LOD2.fbx",
+   "ConstructionWorker/SK_ConstructionWorker_LOD3.fbx"
+  ],
+  "animations": [
+   "A_ConstructionWorker_Idle.fbx",
+   "A_ConstructionWorker_Interact.fbx",
+   "A_ConstructionWorker_Jump.fbx",
+   "A_ConstructionWorker_Run.fbx",
+   "A_ConstructionWorker_TurnLeft90.fbx",
+   "A_ConstructionWorker_TurnRight90.fbx",
+   "A_ConstructionWorker_Walk.fbx"
+  ],
+  "materials": {
+   "M_ConstructionWorker_acc": {
+    "base": "M_ConstructionWorker_acc_BaseColor.png",
+    "normal": "M_ConstructionWorker_acc_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_ConstructionWorker_Eyebrows": {
+    "base": "M_ConstructionWorker_Eyebrows_BaseColor.png",
+    "normal": "M_ConstructionWorker_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_ConstructionWorker_Eyelashes": {
+    "base": "M_ConstructionWorker_Eyelashes_BaseColor.png",
+    "normal": "M_ConstructionWorker_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_ConstructionWorker_eyes": {
+    "base": "M_ConstructionWorker_eyes_BaseColor.png",
+    "normal": "M_ConstructionWorker_eyes_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_ConstructionWorker_hair": {
+    "base": "M_ConstructionWorker_hair_BaseColor.png",
+    "normal": "M_ConstructionWorker_hair_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_ConstructionWorker_male_worksuit01": {
+    "base": "M_ConstructionWorker_male_worksuit01_BaseColor.png",
+    "normal": "M_ConstructionWorker_male_worksuit01_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_male_worksuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_ConstructionWorker_shoes01": {
+    "base": "M_ConstructionWorker_shoes01_BaseColor.png",
+    "normal": "M_ConstructionWorker_shoes01_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_shoes01_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_ConstructionWorker_skin": {
+    "base": "M_ConstructionWorker_skin_BaseColor.png",
+    "normal": "M_ConstructionWorker_skin_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   },
+   "M_ConstructionWorker_vest": {
+    "base": "M_ConstructionWorker_vest_BaseColor.png",
+    "normal": "M_ConstructionWorker_vest_Normal_OpenGL.png",
+    "orm": "M_ConstructionWorker_vest_ORM.png",
+    "alpha": false,
+    "size": 512,
+    "kind": "cloth",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 27195,
+   "LOD1": 13596,
+   "LOD2": 6798,
+   "LOD3": 2719
+  },
+  "speeds_cm_s": {
+   "Walk": 176.6,
+   "Run": 437.2
+  }
+ },
+ "DeliveryWorker": {
+  "mesh": "DeliveryWorker/SK_DeliveryWorker.fbx",
+  "lods": [
+   "DeliveryWorker/SK_DeliveryWorker_LOD1.fbx",
+   "DeliveryWorker/SK_DeliveryWorker_LOD2.fbx",
+   "DeliveryWorker/SK_DeliveryWorker_LOD3.fbx"
+  ],
+  "animations": [
+   "A_DeliveryWorker_Idle.fbx",
+   "A_DeliveryWorker_Interact.fbx",
+   "A_DeliveryWorker_Jump.fbx",
+   "A_DeliveryWorker_Run.fbx",
+   "A_DeliveryWorker_TurnLeft90.fbx",
+   "A_DeliveryWorker_TurnRight90.fbx",
+   "A_DeliveryWorker_Walk.fbx"
+  ],
+  "materials": {
+   "M_DeliveryWorker_acc": {
+    "base": "M_DeliveryWorker_acc_BaseColor.png",
+    "normal": "M_DeliveryWorker_acc_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_DeliveryWorker_backpack": {
+    "base": "M_DeliveryWorker_backpack_BaseColor.png",
+    "normal": "M_DeliveryWorker_backpack_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_backpack_ORM.png",
+    "alpha": false,
+    "size": 512,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_DeliveryWorker_Eyebrows": {
+    "base": "M_DeliveryWorker_Eyebrows_BaseColor.png",
+    "normal": "M_DeliveryWorker_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_DeliveryWorker_Eyelashes": {
+    "base": "M_DeliveryWorker_Eyelashes_BaseColor.png",
+    "normal": "M_DeliveryWorker_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_DeliveryWorker_eyes": {
+    "base": "M_DeliveryWorker_eyes_BaseColor.png",
+    "normal": "M_DeliveryWorker_eyes_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_DeliveryWorker_hair": {
+    "base": "M_DeliveryWorker_hair_BaseColor.png",
+    "normal": "M_DeliveryWorker_hair_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_DeliveryWorker_male_casualsuit06": {
+    "base": "M_DeliveryWorker_male_casualsuit06_BaseColor.png",
+    "normal": "M_DeliveryWorker_male_casualsuit06_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_male_casualsuit06_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_DeliveryWorker_shoes05": {
+    "base": "M_DeliveryWorker_shoes05_BaseColor.png",
+    "normal": "M_DeliveryWorker_shoes05_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_shoes05_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_DeliveryWorker_skin": {
+    "base": "M_DeliveryWorker_skin_BaseColor.png",
+    "normal": "M_DeliveryWorker_skin_Normal_OpenGL.png",
+    "orm": "M_DeliveryWorker_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 26599,
+   "LOD1": 13298,
+   "LOD2": 6649,
+   "LOD3": 2658
+  },
+  "speeds_cm_s": {
+   "Walk": 170.0,
+   "Run": 421.3
+  }
+ },
+ "Doctor": {
+  "mesh": "Doctor/SK_Doctor.fbx",
+  "lods": [
+   "Doctor/SK_Doctor_LOD1.fbx",
+   "Doctor/SK_Doctor_LOD2.fbx",
+   "Doctor/SK_Doctor_LOD3.fbx"
+  ],
+  "animations": [
+   "A_Doctor_Idle.fbx",
+   "A_Doctor_Interact.fbx",
+   "A_Doctor_Jump.fbx",
+   "A_Doctor_Run.fbx",
+   "A_Doctor_TurnLeft90.fbx",
+   "A_Doctor_TurnRight90.fbx",
+   "A_Doctor_Walk.fbx"
+  ],
+  "materials": {
+   "M_Doctor_acc": {
+    "base": "M_Doctor_acc_BaseColor.png",
+    "normal": "M_Doctor_acc_Normal_OpenGL.png",
+    "orm": "M_Doctor_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_Doctor_Eyebrows": {
+    "base": "M_Doctor_Eyebrows_BaseColor.png",
+    "normal": "M_Doctor_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_Doctor_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Doctor_Eyelashes": {
+    "base": "M_Doctor_Eyelashes_BaseColor.png",
+    "normal": "M_Doctor_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_Doctor_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Doctor_eyes": {
+    "base": "M_Doctor_eyes_BaseColor.png",
+    "normal": "M_Doctor_eyes_Normal_OpenGL.png",
+    "orm": "M_Doctor_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_Doctor_female_elegantsuit01": {
+    "base": "M_Doctor_female_elegantsuit01_BaseColor.png",
+    "normal": "M_Doctor_female_elegantsuit01_Normal_OpenGL.png",
+    "orm": "M_Doctor_female_elegantsuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_Doctor_hair": {
+    "base": "M_Doctor_hair_BaseColor.png",
+    "normal": "M_Doctor_hair_Normal_OpenGL.png",
+    "orm": "M_Doctor_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_Doctor_labcoat": {
+    "base": "M_Doctor_labcoat_BaseColor.png",
+    "normal": "M_Doctor_labcoat_Normal_OpenGL.png",
+    "orm": "M_Doctor_labcoat_ORM.png",
+    "alpha": false,
+    "size": 512,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_Doctor_shoes04": {
+    "base": "M_Doctor_shoes04_BaseColor.png",
+    "normal": "M_Doctor_shoes04_Normal_OpenGL.png",
+    "orm": "M_Doctor_shoes04_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_Doctor_skin": {
+    "base": "M_Doctor_skin_BaseColor.png",
+    "normal": "M_Doctor_skin_Normal_OpenGL.png",
+    "orm": "M_Doctor_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 28370,
+   "LOD1": 14185,
+   "LOD2": 7091,
+   "LOD3": 2836
+  },
+  "speeds_cm_s": {
+   "Walk": 155.7,
+   "Run": 385.3
+  }
+ },
+ "FemaleCivilian": {
+  "mesh": "FemaleCivilian/SK_FemaleCivilian.fbx",
+  "lods": [
+   "FemaleCivilian/SK_FemaleCivilian_LOD1.fbx",
+   "FemaleCivilian/SK_FemaleCivilian_LOD2.fbx",
+   "FemaleCivilian/SK_FemaleCivilian_LOD3.fbx"
+  ],
+  "animations": [
+   "A_FemaleCivilian_Idle.fbx",
+   "A_FemaleCivilian_Interact.fbx",
+   "A_FemaleCivilian_Jump.fbx",
+   "A_FemaleCivilian_Run.fbx",
+   "A_FemaleCivilian_TurnLeft90.fbx",
+   "A_FemaleCivilian_TurnRight90.fbx",
+   "A_FemaleCivilian_Walk.fbx"
+  ],
+  "materials": {
+   "M_FemaleCivilian_Eyebrows": {
+    "base": "M_FemaleCivilian_Eyebrows_BaseColor.png",
+    "normal": "M_FemaleCivilian_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_FemaleCivilian_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_FemaleCivilian_Eyelashes": {
+    "base": "M_FemaleCivilian_Eyelashes_BaseColor.png",
+    "normal": "M_FemaleCivilian_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_FemaleCivilian_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_FemaleCivilian_eyes": {
+    "base": "M_FemaleCivilian_eyes_BaseColor.png",
+    "normal": "M_FemaleCivilian_eyes_Normal_OpenGL.png",
+    "orm": "M_FemaleCivilian_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_FemaleCivilian_female_casualsuit01": {
+    "base": "M_FemaleCivilian_female_casualsuit01_BaseColor.png",
+    "normal": "M_FemaleCivilian_female_casualsuit01_Normal_OpenGL.png",
+    "orm": "M_FemaleCivilian_female_casualsuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_FemaleCivilian_hair": {
+    "base": "M_FemaleCivilian_hair_BaseColor.png",
+    "normal": "M_FemaleCivilian_hair_Normal_OpenGL.png",
+    "orm": "M_FemaleCivilian_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_FemaleCivilian_shoes06": {
+    "base": "M_FemaleCivilian_shoes06_BaseColor.png",
+    "normal": "M_FemaleCivilian_shoes06_Normal_OpenGL.png",
+    "orm": "M_FemaleCivilian_shoes06_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_FemaleCivilian_skin": {
+    "base": "M_FemaleCivilian_skin_BaseColor.png",
+    "normal": "M_FemaleCivilian_skin_Normal_OpenGL.png",
+    "orm": "M_FemaleCivilian_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 27513,
+   "LOD1": 13755,
+   "LOD2": 6878,
+   "LOD3": 2751
+  },
+  "speeds_cm_s": {
+   "Walk": 162.2,
+   "Run": 401.4
+  }
+ },
+ "MaleCivilian": {
+  "mesh": "MaleCivilian/SK_MaleCivilian.fbx",
+  "lods": [
+   "MaleCivilian/SK_MaleCivilian_LOD1.fbx",
+   "MaleCivilian/SK_MaleCivilian_LOD2.fbx",
+   "MaleCivilian/SK_MaleCivilian_LOD3.fbx"
+  ],
+  "animations": [
+   "A_MaleCivilian_Idle.fbx",
+   "A_MaleCivilian_Interact.fbx",
+   "A_MaleCivilian_Jump.fbx",
+   "A_MaleCivilian_Run.fbx",
+   "A_MaleCivilian_TurnLeft90.fbx",
+   "A_MaleCivilian_TurnRight90.fbx",
+   "A_MaleCivilian_Walk.fbx"
+  ],
+  "materials": {
+   "M_MaleCivilian_Eyebrows": {
+    "base": "M_MaleCivilian_Eyebrows_BaseColor.png",
+    "normal": "M_MaleCivilian_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_MaleCivilian_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_MaleCivilian_Eyelashes": {
+    "base": "M_MaleCivilian_Eyelashes_BaseColor.png",
+    "normal": "M_MaleCivilian_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_MaleCivilian_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_MaleCivilian_eyes": {
+    "base": "M_MaleCivilian_eyes_BaseColor.png",
+    "normal": "M_MaleCivilian_eyes_Normal_OpenGL.png",
+    "orm": "M_MaleCivilian_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_MaleCivilian_hair": {
+    "base": "M_MaleCivilian_hair_BaseColor.png",
+    "normal": "M_MaleCivilian_hair_Normal_OpenGL.png",
+    "orm": "M_MaleCivilian_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_MaleCivilian_male_casualsuit05": {
+    "base": "M_MaleCivilian_male_casualsuit05_BaseColor.png",
+    "normal": "M_MaleCivilian_male_casualsuit05_Normal_OpenGL.png",
+    "orm": "M_MaleCivilian_male_casualsuit05_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_MaleCivilian_shoes05": {
+    "base": "M_MaleCivilian_shoes05_BaseColor.png",
+    "normal": "M_MaleCivilian_shoes05_Normal_OpenGL.png",
+    "orm": "M_MaleCivilian_shoes05_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_MaleCivilian_skin": {
+    "base": "M_MaleCivilian_skin_BaseColor.png",
+    "normal": "M_MaleCivilian_skin_Normal_OpenGL.png",
+    "orm": "M_MaleCivilian_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 25196,
+   "LOD1": 12597,
+   "LOD2": 6299,
+   "LOD3": 2518
+  },
+  "speeds_cm_s": {
+   "Walk": 177.3,
+   "Run": 439.7
+  }
+ },
+ "Mechanic": {
+  "mesh": "Mechanic/SK_Mechanic.fbx",
+  "lods": [
+   "Mechanic/SK_Mechanic_LOD1.fbx",
+   "Mechanic/SK_Mechanic_LOD2.fbx",
+   "Mechanic/SK_Mechanic_LOD3.fbx"
+  ],
+  "animations": [
+   "A_Mechanic_Idle.fbx",
+   "A_Mechanic_Interact.fbx",
+   "A_Mechanic_Jump.fbx",
+   "A_Mechanic_Run.fbx",
+   "A_Mechanic_TurnLeft90.fbx",
+   "A_Mechanic_TurnRight90.fbx",
+   "A_Mechanic_Walk.fbx"
+  ],
+  "materials": {
+   "M_Mechanic_acc": {
+    "base": "M_Mechanic_acc_BaseColor.png",
+    "normal": "M_Mechanic_acc_Normal_OpenGL.png",
+    "orm": "M_Mechanic_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_Mechanic_Eyebrows": {
+    "base": "M_Mechanic_Eyebrows_BaseColor.png",
+    "normal": "M_Mechanic_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_Mechanic_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Mechanic_Eyelashes": {
+    "base": "M_Mechanic_Eyelashes_BaseColor.png",
+    "normal": "M_Mechanic_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_Mechanic_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Mechanic_eyes": {
+    "base": "M_Mechanic_eyes_BaseColor.png",
+    "normal": "M_Mechanic_eyes_Normal_OpenGL.png",
+    "orm": "M_Mechanic_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_Mechanic_hair": {
+    "base": "M_Mechanic_hair_BaseColor.png",
+    "normal": "M_Mechanic_hair_Normal_OpenGL.png",
+    "orm": "M_Mechanic_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_Mechanic_male_worksuit01": {
+    "base": "M_Mechanic_male_worksuit01_BaseColor.png",
+    "normal": "M_Mechanic_male_worksuit01_Normal_OpenGL.png",
+    "orm": "M_Mechanic_male_worksuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_Mechanic_shoes02": {
+    "base": "M_Mechanic_shoes02_BaseColor.png",
+    "normal": "M_Mechanic_shoes02_Normal_OpenGL.png",
+    "orm": "M_Mechanic_shoes02_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_Mechanic_skin": {
+    "base": "M_Mechanic_skin_BaseColor.png",
+    "normal": "M_Mechanic_skin_Normal_OpenGL.png",
+    "orm": "M_Mechanic_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 25424,
+   "LOD1": 12712,
+   "LOD2": 6356,
+   "LOD3": 2542
+  },
+  "speeds_cm_s": {
+   "Walk": 159.2,
+   "Run": 394.7
+  }
+ },
+ "Nurse": {
+  "mesh": "Nurse/SK_Nurse.fbx",
+  "lods": [
+   "Nurse/SK_Nurse_LOD1.fbx",
+   "Nurse/SK_Nurse_LOD2.fbx",
+   "Nurse/SK_Nurse_LOD3.fbx"
+  ],
+  "animations": [
+   "A_Nurse_Idle.fbx",
+   "A_Nurse_Interact.fbx",
+   "A_Nurse_Jump.fbx",
+   "A_Nurse_Run.fbx",
+   "A_Nurse_TurnLeft90.fbx",
+   "A_Nurse_TurnRight90.fbx",
+   "A_Nurse_Walk.fbx"
+  ],
+  "materials": {
+   "M_Nurse_acc": {
+    "base": "M_Nurse_acc_BaseColor.png",
+    "normal": "M_Nurse_acc_Normal_OpenGL.png",
+    "orm": "M_Nurse_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_Nurse_Eyebrows": {
+    "base": "M_Nurse_Eyebrows_BaseColor.png",
+    "normal": "M_Nurse_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_Nurse_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Nurse_Eyelashes": {
+    "base": "M_Nurse_Eyelashes_BaseColor.png",
+    "normal": "M_Nurse_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_Nurse_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Nurse_eyes": {
+    "base": "M_Nurse_eyes_BaseColor.png",
+    "normal": "M_Nurse_eyes_Normal_OpenGL.png",
+    "orm": "M_Nurse_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_Nurse_female_casualsuit01": {
+    "base": "M_Nurse_female_casualsuit01_BaseColor.png",
+    "normal": "M_Nurse_female_casualsuit01_Normal_OpenGL.png",
+    "orm": "M_Nurse_female_casualsuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_Nurse_hair": {
+    "base": "M_Nurse_hair_BaseColor.png",
+    "normal": "M_Nurse_hair_Normal_OpenGL.png",
+    "orm": "M_Nurse_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_Nurse_shoes06": {
+    "base": "M_Nurse_shoes06_BaseColor.png",
+    "normal": "M_Nurse_shoes06_Normal_OpenGL.png",
+    "orm": "M_Nurse_shoes06_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_Nurse_skin": {
+    "base": "M_Nurse_skin_BaseColor.png",
+    "normal": "M_Nurse_skin_Normal_OpenGL.png",
+    "orm": "M_Nurse_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 28328,
+   "LOD1": 14164,
+   "LOD2": 7082,
+   "LOD3": 2832
+  },
+  "speeds_cm_s": {
+   "Walk": 139.9,
+   "Run": 345.2
+  }
+ },
+ "PoliceOfficer": {
+  "mesh": "PoliceOfficer/SK_PoliceOfficer.fbx",
+  "lods": [
+   "PoliceOfficer/SK_PoliceOfficer_LOD1.fbx",
+   "PoliceOfficer/SK_PoliceOfficer_LOD2.fbx",
+   "PoliceOfficer/SK_PoliceOfficer_LOD3.fbx"
+  ],
+  "animations": [
+   "A_PoliceOfficer_Idle.fbx",
+   "A_PoliceOfficer_Interact.fbx",
+   "A_PoliceOfficer_Jump.fbx",
+   "A_PoliceOfficer_Run.fbx",
+   "A_PoliceOfficer_TurnLeft90.fbx",
+   "A_PoliceOfficer_TurnRight90.fbx",
+   "A_PoliceOfficer_Walk.fbx"
+  ],
+  "materials": {
+   "M_PoliceOfficer_acc": {
+    "base": "M_PoliceOfficer_acc_BaseColor.png",
+    "normal": "M_PoliceOfficer_acc_Normal_OpenGL.png",
+    "orm": "M_PoliceOfficer_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_PoliceOfficer_Eyebrows": {
+    "base": "M_PoliceOfficer_Eyebrows_BaseColor.png",
+    "normal": "M_PoliceOfficer_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_PoliceOfficer_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_PoliceOfficer_Eyelashes": {
+    "base": "M_PoliceOfficer_Eyelashes_BaseColor.png",
+    "normal": "M_PoliceOfficer_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_PoliceOfficer_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_PoliceOfficer_eyes": {
+    "base": "M_PoliceOfficer_eyes_BaseColor.png",
+    "normal": "M_PoliceOfficer_eyes_Normal_OpenGL.png",
+    "orm": "M_PoliceOfficer_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_PoliceOfficer_hair": {
+    "base": "M_PoliceOfficer_hair_BaseColor.png",
+    "normal": "M_PoliceOfficer_hair_Normal_OpenGL.png",
+    "orm": "M_PoliceOfficer_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_PoliceOfficer_male_casualsuit01": {
+    "base": "M_PoliceOfficer_male_casualsuit01_BaseColor.png",
+    "normal": "M_PoliceOfficer_male_casualsuit01_Normal_OpenGL.png",
+    "orm": "M_PoliceOfficer_male_casualsuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_PoliceOfficer_shoes03": {
+    "base": "M_PoliceOfficer_shoes03_BaseColor.png",
+    "normal": "M_PoliceOfficer_shoes03_Normal_OpenGL.png",
+    "orm": "M_PoliceOfficer_shoes03_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_PoliceOfficer_skin": {
+    "base": "M_PoliceOfficer_skin_BaseColor.png",
+    "normal": "M_PoliceOfficer_skin_Normal_OpenGL.png",
+    "orm": "M_PoliceOfficer_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 31461,
+   "LOD1": 15729,
+   "LOD2": 7864,
+   "LOD3": 3145
+  },
+  "speeds_cm_s": {
+   "Walk": 186.0,
+   "Run": 458.6
+  }
+ },
+ "SecurityGuard": {
+  "mesh": "SecurityGuard/SK_SecurityGuard.fbx",
+  "lods": [
+   "SecurityGuard/SK_SecurityGuard_LOD1.fbx",
+   "SecurityGuard/SK_SecurityGuard_LOD2.fbx",
+   "SecurityGuard/SK_SecurityGuard_LOD3.fbx"
+  ],
+  "animations": [
+   "A_SecurityGuard_Idle.fbx",
+   "A_SecurityGuard_Interact.fbx",
+   "A_SecurityGuard_Jump.fbx",
+   "A_SecurityGuard_Run.fbx",
+   "A_SecurityGuard_TurnLeft90.fbx",
+   "A_SecurityGuard_TurnRight90.fbx",
+   "A_SecurityGuard_Walk.fbx"
+  ],
+  "materials": {
+   "M_SecurityGuard_acc": {
+    "base": "M_SecurityGuard_acc_BaseColor.png",
+    "normal": "M_SecurityGuard_acc_Normal_OpenGL.png",
+    "orm": "M_SecurityGuard_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_SecurityGuard_Eyebrows": {
+    "base": "M_SecurityGuard_Eyebrows_BaseColor.png",
+    "normal": "M_SecurityGuard_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_SecurityGuard_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_SecurityGuard_Eyelashes": {
+    "base": "M_SecurityGuard_Eyelashes_BaseColor.png",
+    "normal": "M_SecurityGuard_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_SecurityGuard_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_SecurityGuard_eyes": {
+    "base": "M_SecurityGuard_eyes_BaseColor.png",
+    "normal": "M_SecurityGuard_eyes_Normal_OpenGL.png",
+    "orm": "M_SecurityGuard_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_SecurityGuard_female_casualsuit01": {
+    "base": "M_SecurityGuard_female_casualsuit01_BaseColor.png",
+    "normal": "M_SecurityGuard_female_casualsuit01_Normal_OpenGL.png",
+    "orm": "M_SecurityGuard_female_casualsuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_SecurityGuard_hair": {
+    "base": "M_SecurityGuard_hair_BaseColor.png",
+    "normal": "M_SecurityGuard_hair_Normal_OpenGL.png",
+    "orm": "M_SecurityGuard_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_SecurityGuard_shoes04": {
+    "base": "M_SecurityGuard_shoes04_BaseColor.png",
+    "normal": "M_SecurityGuard_shoes04_Normal_OpenGL.png",
+    "orm": "M_SecurityGuard_shoes04_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_SecurityGuard_skin": {
+    "base": "M_SecurityGuard_skin_BaseColor.png",
+    "normal": "M_SecurityGuard_skin_Normal_OpenGL.png",
+    "orm": "M_SecurityGuard_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 27961,
+   "LOD1": 13980,
+   "LOD2": 6989,
+   "LOD3": 2796
+  },
+  "speeds_cm_s": {
+   "Walk": 155.9,
+   "Run": 385.9
+  }
+ },
+ "Shopkeeper": {
+  "mesh": "Shopkeeper/SK_Shopkeeper.fbx",
+  "lods": [
+   "Shopkeeper/SK_Shopkeeper_LOD1.fbx",
+   "Shopkeeper/SK_Shopkeeper_LOD2.fbx",
+   "Shopkeeper/SK_Shopkeeper_LOD3.fbx"
+  ],
+  "animations": [
+   "A_Shopkeeper_Idle.fbx",
+   "A_Shopkeeper_Interact.fbx",
+   "A_Shopkeeper_Jump.fbx",
+   "A_Shopkeeper_Run.fbx",
+   "A_Shopkeeper_TurnLeft90.fbx",
+   "A_Shopkeeper_TurnRight90.fbx",
+   "A_Shopkeeper_Walk.fbx"
+  ],
+  "materials": {
+   "M_Shopkeeper_acc": {
+    "base": "M_Shopkeeper_acc_BaseColor.png",
+    "normal": "M_Shopkeeper_acc_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_acc_ORM.png",
+    "alpha": false,
+    "size": 128,
+    "kind": "palette",
+    "metal_value": 0.0
+   },
+   "M_Shopkeeper_apron": {
+    "base": "M_Shopkeeper_apron_BaseColor.png",
+    "normal": "M_Shopkeeper_apron_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_apron_ORM.png",
+    "alpha": false,
+    "size": 512,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_Shopkeeper_Eyebrows": {
+    "base": "M_Shopkeeper_Eyebrows_BaseColor.png",
+    "normal": "M_Shopkeeper_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Shopkeeper_Eyelashes": {
+    "base": "M_Shopkeeper_Eyelashes_BaseColor.png",
+    "normal": "M_Shopkeeper_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_Shopkeeper_eyes": {
+    "base": "M_Shopkeeper_eyes_BaseColor.png",
+    "normal": "M_Shopkeeper_eyes_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_Shopkeeper_female_casualsuit01": {
+    "base": "M_Shopkeeper_female_casualsuit01_BaseColor.png",
+    "normal": "M_Shopkeeper_female_casualsuit01_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_female_casualsuit01_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_Shopkeeper_hair": {
+    "base": "M_Shopkeeper_hair_BaseColor.png",
+    "normal": "M_Shopkeeper_hair_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_hair_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "hair",
+    "metal_value": 0.0
+   },
+   "M_Shopkeeper_shoes01": {
+    "base": "M_Shopkeeper_shoes01_BaseColor.png",
+    "normal": "M_Shopkeeper_shoes01_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_shoes01_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_Shopkeeper_skin": {
+    "base": "M_Shopkeeper_skin_BaseColor.png",
+    "normal": "M_Shopkeeper_skin_Normal_OpenGL.png",
+    "orm": "M_Shopkeeper_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 26608,
+   "LOD1": 13304,
+   "LOD2": 6652,
+   "LOD3": 2659
+  },
+  "speeds_cm_s": {
+   "Walk": 146.0,
+   "Run": 361.1
+  }
+ },
+ "StreetVendor": {
+  "mesh": "StreetVendor/SK_StreetVendor.fbx",
+  "lods": [
+   "StreetVendor/SK_StreetVendor_LOD1.fbx",
+   "StreetVendor/SK_StreetVendor_LOD2.fbx",
+   "StreetVendor/SK_StreetVendor_LOD3.fbx"
+  ],
+  "animations": [
+   "A_StreetVendor_Idle.fbx",
+   "A_StreetVendor_Interact.fbx",
+   "A_StreetVendor_Jump.fbx",
+   "A_StreetVendor_Run.fbx",
+   "A_StreetVendor_TurnLeft90.fbx",
+   "A_StreetVendor_TurnRight90.fbx",
+   "A_StreetVendor_Walk.fbx"
+  ],
+  "materials": {
+   "M_StreetVendor_apron": {
+    "base": "M_StreetVendor_apron_BaseColor.png",
+    "normal": "M_StreetVendor_apron_Normal_OpenGL.png",
+    "orm": "M_StreetVendor_apron_ORM.png",
+    "alpha": false,
+    "size": 512,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_StreetVendor_Eyebrows": {
+    "base": "M_StreetVendor_Eyebrows_BaseColor.png",
+    "normal": "M_StreetVendor_Eyebrows_Normal_OpenGL.png",
+    "orm": "M_StreetVendor_Eyebrows_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_StreetVendor_Eyelashes": {
+    "base": "M_StreetVendor_Eyelashes_BaseColor.png",
+    "normal": "M_StreetVendor_Eyelashes_Normal_OpenGL.png",
+    "orm": "M_StreetVendor_Eyelashes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "fine",
+    "metal_value": 0.0
+   },
+   "M_StreetVendor_eyes": {
+    "base": "M_StreetVendor_eyes_BaseColor.png",
+    "normal": "M_StreetVendor_eyes_Normal_OpenGL.png",
+    "orm": "M_StreetVendor_eyes_ORM.png",
+    "alpha": true,
+    "size": 512,
+    "kind": "eye",
+    "metal_value": 0.0
+   },
+   "M_StreetVendor_fedora01": {
+    "base": "M_StreetVendor_fedora01_BaseColor.png",
+    "normal": "M_StreetVendor_fedora01_Normal_OpenGL.png",
+    "orm": "M_StreetVendor_fedora01_ORM.png",
+    "alpha": true,
+    "size": 1024,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_StreetVendor_male_casualsuit03": {
+    "base": "M_StreetVendor_male_casualsuit03_BaseColor.png",
+    "normal": "M_StreetVendor_male_casualsuit03_Normal_OpenGL.png",
+    "orm": "M_StreetVendor_male_casualsuit03_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "cloth",
+    "metal_value": 0.0
+   },
+   "M_StreetVendor_shoes02": {
+    "base": "M_StreetVendor_shoes02_BaseColor.png",
+    "normal": "M_StreetVendor_shoes02_Normal_OpenGL.png",
+    "orm": "M_StreetVendor_shoes02_ORM.png",
+    "alpha": false,
+    "size": 1024,
+    "kind": "leather",
+    "metal_value": 0.0
+   },
+   "M_StreetVendor_skin": {
+    "base": "M_StreetVendor_skin_BaseColor.png",
+    "normal": "M_StreetVendor_skin_Normal_OpenGL.png",
+    "orm": "M_StreetVendor_skin_ORM.png",
+    "alpha": false,
+    "size": 2048,
+    "kind": "skin",
+    "metal_value": 0.0
+   }
+  },
+  "triangles": {
+   "LOD0": 22058,
+   "LOD1": 11029,
+   "LOD2": 5513,
+   "LOD3": 2205
+  },
+  "speeds_cm_s": {
+   "Walk": 160.6,
+   "Run": 396.5
+  }
+ }
+}

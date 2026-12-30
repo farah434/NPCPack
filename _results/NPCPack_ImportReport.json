@@ -1,0 +1,2418 @@
+{
+ "engine": "5.9.0-61469031+++UE5+Release-5.9",
+ "seconds": 375.0,
+ "ok": 482,
+ "failed": 0,
+ "steps": [
+  {
+   "ok": true,
+   "step": "disable Interchange FBX importer (legacy importer honours the options below)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "pre-flight (manifest, files, engine version)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_male_elegantsuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_male_elegantsuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_male_elegantsuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_shoes03_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_shoes03_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_shoes03_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Businessman_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_male_worksuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_male_worksuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_male_worksuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_shoes01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_shoes01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_shoes01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_vest_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_vest_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_ConstructionWorker_vest_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_backpack_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_backpack_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_backpack_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_male_casualsuit06_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_male_casualsuit06_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_male_casualsuit06_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_shoes05_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_shoes05_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_shoes05_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_DeliveryWorker_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_female_elegantsuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_female_elegantsuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_female_elegantsuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_labcoat_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_labcoat_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_labcoat_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_shoes04_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_shoes04_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_shoes04_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Doctor_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_female_casualsuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_female_casualsuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_female_casualsuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_shoes06_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_shoes06_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_shoes06_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_FemaleCivilian_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_male_casualsuit05_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_male_casualsuit05_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_male_casualsuit05_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_shoes05_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_shoes05_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_shoes05_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_MaleCivilian_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_male_worksuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_male_worksuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_male_worksuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_shoes02_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_shoes02_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_shoes02_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Mechanic_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_female_casualsuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_female_casualsuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_female_casualsuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_shoes06_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_shoes06_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_shoes06_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Nurse_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_male_casualsuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_male_casualsuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_male_casualsuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_shoes03_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_shoes03_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_shoes03_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_PoliceOfficer_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_female_casualsuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_female_casualsuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_female_casualsuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_shoes04_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_shoes04_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_shoes04_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_SecurityGuard_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_acc_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_acc_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_acc_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_apron_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_apron_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_apron_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_female_casualsuit01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_female_casualsuit01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_female_casualsuit01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_hair_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_hair_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_hair_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_shoes01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_shoes01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_shoes01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_Shopkeeper_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_apron_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_apron_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_apron_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_Eyebrows_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_Eyebrows_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_Eyebrows_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_Eyelashes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_Eyelashes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_Eyelashes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_eyes_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_eyes_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_eyes_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_fedora01_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_fedora01_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_fedora01_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_male_casualsuit03_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_male_casualsuit03_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_male_casualsuit03_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_shoes02_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_shoes02_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_shoes02_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_skin_BaseColor.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_skin_Normal_OpenGL.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "texture M_StreetVendor_skin_ORM.png",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import textures",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import preview poster",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "default textures for master materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "master material M_NPC_Opaque",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "master material M_NPC_Masked",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: animation A_Businessman_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: animation A_Businessman_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: animation A_Businessman_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: animation A_Businessman_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: animation A_Businessman_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: animation A_Businessman_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: animation A_Businessman_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Businessman: Blueprint BP_NPC_Businessman",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character Businessman",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: animation A_ConstructionWorker_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: animation A_ConstructionWorker_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: animation A_ConstructionWorker_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: animation A_ConstructionWorker_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: animation A_ConstructionWorker_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: animation A_ConstructionWorker_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: animation A_ConstructionWorker_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "ConstructionWorker: Blueprint BP_NPC_ConstructionWorker",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character ConstructionWorker",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: animation A_DeliveryWorker_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: animation A_DeliveryWorker_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: animation A_DeliveryWorker_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: animation A_DeliveryWorker_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: animation A_DeliveryWorker_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: animation A_DeliveryWorker_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: animation A_DeliveryWorker_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "DeliveryWorker: Blueprint BP_NPC_DeliveryWorker",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character DeliveryWorker",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: animation A_Doctor_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: animation A_Doctor_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: animation A_Doctor_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: animation A_Doctor_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: animation A_Doctor_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: animation A_Doctor_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: animation A_Doctor_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Doctor: Blueprint BP_NPC_Doctor",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character Doctor",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: animation A_FemaleCivilian_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: animation A_FemaleCivilian_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: animation A_FemaleCivilian_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: animation A_FemaleCivilian_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: animation A_FemaleCivilian_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: animation A_FemaleCivilian_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: animation A_FemaleCivilian_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "FemaleCivilian: Blueprint BP_NPC_FemaleCivilian",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character FemaleCivilian",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: animation A_MaleCivilian_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: animation A_MaleCivilian_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: animation A_MaleCivilian_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: animation A_MaleCivilian_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: animation A_MaleCivilian_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: animation A_MaleCivilian_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: animation A_MaleCivilian_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "MaleCivilian: Blueprint BP_NPC_MaleCivilian",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character MaleCivilian",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: animation A_Mechanic_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: animation A_Mechanic_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: animation A_Mechanic_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: animation A_Mechanic_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: animation A_Mechanic_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: animation A_Mechanic_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: animation A_Mechanic_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Mechanic: Blueprint BP_NPC_Mechanic",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character Mechanic",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: animation A_Nurse_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: animation A_Nurse_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: animation A_Nurse_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: animation A_Nurse_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: animation A_Nurse_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: animation A_Nurse_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: animation A_Nurse_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Nurse: Blueprint BP_NPC_Nurse",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character Nurse",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: animation A_PoliceOfficer_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: animation A_PoliceOfficer_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: animation A_PoliceOfficer_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: animation A_PoliceOfficer_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: animation A_PoliceOfficer_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: animation A_PoliceOfficer_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: animation A_PoliceOfficer_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "PoliceOfficer: Blueprint BP_NPC_PoliceOfficer",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character PoliceOfficer",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: animation A_SecurityGuard_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: animation A_SecurityGuard_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: animation A_SecurityGuard_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: animation A_SecurityGuard_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: animation A_SecurityGuard_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: animation A_SecurityGuard_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: animation A_SecurityGuard_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "SecurityGuard: Blueprint BP_NPC_SecurityGuard",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character SecurityGuard",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: animation A_Shopkeeper_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: animation A_Shopkeeper_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: animation A_Shopkeeper_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: animation A_Shopkeeper_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: animation A_Shopkeeper_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: animation A_Shopkeeper_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: animation A_Shopkeeper_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "Shopkeeper: Blueprint BP_NPC_Shopkeeper",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character Shopkeeper",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: LOD1",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: LOD2",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: LOD3",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: assign materials",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: animation A_StreetVendor_Idle.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: animation A_StreetVendor_Interact.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: animation A_StreetVendor_Jump.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: animation A_StreetVendor_Run.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: animation A_StreetVendor_TurnLeft90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: animation A_StreetVendor_TurnRight90.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: animation A_StreetVendor_Walk.fbx",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "StreetVendor: Blueprint BP_NPC_StreetVendor",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "import character StreetVendor",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "light mobility",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "sky atmosphere",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "floor",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "player start",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label Businessman",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label ConstructionWorker",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label DeliveryWorker",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label Doctor",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label FemaleCivilian",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label MaleCivilian",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label Mechanic",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label Nurse",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label PoliceOfficer",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label SecurityGuard",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label Shopkeeper",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "label StreetVendor",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "demo level L_Showcase",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "light mobility",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "sky atmosphere",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "floor",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "player start",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "demo level L_AnimationGallery",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "verified 12 characters (see failures above, if any)",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "post-import verification",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "step": "save all",
+   "detail": ""
+  }
+ ]
+}

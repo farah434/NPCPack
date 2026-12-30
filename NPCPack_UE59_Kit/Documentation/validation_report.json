@@ -1,0 +1,974 @@
+{
+ "Businessman": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.863,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 13774,
+   "tri_faces": 2184,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 554,
+   "uv_layers": 1,
+   "tris": 29732
+  },
+  "bones": 60,
+  "materials": 8,
+  "lod_tris": [
+   14866,
+   7432,
+   2972
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0007,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1696,
+    "max_step": 0.302
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0673,
+    "max_step": 0.1022
+   }
+  },
+  "texture_files": 40
+ },
+ "ConstructionWorker": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.865,
+  "zero_area_uv_faces": 3,
+  "topology": {
+   "quads": 12615,
+   "tri_faces": 1965,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 502,
+   "uv_layers": 1,
+   "tris": 27195
+  },
+  "bones": 60,
+  "materials": 9,
+  "lod_tris": [
+   13596,
+   6798,
+   2719
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0007,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1762,
+    "max_step": 0.3025
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0735,
+    "max_step": 0.1023
+   }
+  },
+  "texture_files": 46
+ },
+ "DeliveryWorker": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.906,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 12646,
+   "tri_faces": 1307,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 284,
+   "uv_layers": 1,
+   "tris": 26599
+  },
+  "bones": 60,
+  "materials": 9,
+  "lod_tris": [
+   13298,
+   6649,
+   2658
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0007,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1779,
+    "max_step": 0.3025
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0758,
+    "max_step": 0.1023
+   }
+  },
+  "texture_files": 46
+ },
+ "Doctor": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.922,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 13607,
+   "tri_faces": 1156,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 253,
+   "uv_layers": 1,
+   "tris": 28370
+  },
+  "bones": 60,
+  "materials": 9,
+  "lod_tris": [
+   14185,
+   7091,
+   2830
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0006,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1716,
+    "max_step": 0.3022
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0645,
+    "max_step": 0.1022
+   }
+  },
+  "texture_files": 46
+ },
+ "FemaleCivilian": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.946,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 13375,
+   "tri_faces": 763,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 158,
+   "uv_layers": 1,
+   "tris": 27513
+  },
+  "bones": 60,
+  "materials": 7,
+  "lod_tris": [
+   13755,
+   6878,
+   2751
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0006,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1681,
+    "max_step": 0.2995
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0639,
+    "max_step": 0.1013
+   }
+  },
+  "texture_files": 36
+ },
+ "MaleCivilian": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.917,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 12053,
+   "tri_faces": 1090,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 261,
+   "uv_layers": 1,
+   "tris": 25196
+  },
+  "bones": 60,
+  "materials": 7,
+  "lod_tris": [
+   12597,
+   6299,
+   2518
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0007,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1776,
+    "max_step": 0.3025
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0756,
+    "max_step": 0.1023
+   }
+  },
+  "texture_files": 36
+ },
+ "Mechanic": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.899,
+  "zero_area_uv_faces": 2,
+  "topology": {
+   "quads": 12039,
+   "tri_faces": 1346,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 302,
+   "uv_layers": 1,
+   "tris": 25424
+  },
+  "bones": 60,
+  "materials": 8,
+  "lod_tris": [
+   12712,
+   6356,
+   2542
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0007,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1681,
+    "max_step": 0.3024
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0671,
+    "max_step": 0.1023
+   }
+  },
+  "texture_files": 41
+ },
+ "Nurse": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.947,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 13778,
+   "tri_faces": 772,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 150,
+   "uv_layers": 1,
+   "tris": 28328
+  },
+  "bones": 60,
+  "materials": 8,
+  "lod_tris": [
+   14164,
+   7082,
+   2830
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0006,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1683,
+    "max_step": 0.2989
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0643,
+    "max_step": 0.1011
+   }
+  },
+  "texture_files": 41
+ },
+ "PoliceOfficer": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.829,
+  "zero_area_uv_faces": 3,
+  "topology": {
+   "quads": 14261,
+   "tri_faces": 2939,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 793,
+   "uv_layers": 1,
+   "tris": 31461
+  },
+  "bones": 60,
+  "materials": 8,
+  "lod_tris": [
+   15727,
+   7864,
+   3131
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0007,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1691,
+    "max_step": 0.3013
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0682,
+    "max_step": 0.1019
+   }
+  },
+  "texture_files": 41
+ },
+ "SecurityGuard": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.936,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 13521,
+   "tri_faces": 919,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 172,
+   "uv_layers": 1,
+   "tris": 27961
+  },
+  "bones": 60,
+  "materials": 8,
+  "lod_tris": [
+   13980,
+   6989,
+   2788
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0006,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1711,
+    "max_step": 0.2995
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0655,
+    "max_step": 0.1013
+   }
+  },
+  "texture_files": 41
+ },
+ "Shopkeeper": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.937,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 12873,
+   "tri_faces": 862,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 187,
+   "uv_layers": 1,
+   "tris": 26608
+  },
+  "bones": 60,
+  "materials": 9,
+  "lod_tris": [
+   13304,
+   6652,
+   2657
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0006,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1695,
+    "max_step": 0.3021
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0634,
+    "max_step": 0.1022
+   }
+  },
+  "texture_files": 46
+ },
+ "StreetVendor": {
+  "errors": [],
+  "warnings": [],
+  "quad_share": 0.895,
+  "zero_area_uv_faces": 1,
+  "topology": {
+   "quads": 10416,
+   "tri_faces": 1226,
+   "ngons": 0,
+   "nonmanifold": 0,
+   "loose": 0,
+   "poles_gt5": 303,
+   "uv_layers": 1,
+   "tris": 22058
+  },
+  "bones": 60,
+  "materials": 8,
+  "lod_tris": [
+   11029,
+   5513,
+   2205
+  ],
+  "anims": {
+   "Idle": {
+    "frames": [
+     2,
+     91
+    ],
+    "fcurves": 609,
+    "wrap": 0.0007,
+    "max_step": 0.0018
+   },
+   "Interact": {
+    "frames": [
+     2,
+     77
+    ],
+    "fcurves": 609
+   },
+   "Jump": {
+    "frames": [
+     2,
+     38
+    ],
+    "fcurves": 609
+   },
+   "Run": {
+    "frames": [
+     2,
+     21
+    ],
+    "fcurves": 609,
+    "wrap": 0.1741,
+    "max_step": 0.3024
+   },
+   "TurnLeft90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "TurnRight90": {
+    "frames": [
+     2,
+     32
+    ],
+    "fcurves": 609
+   },
+   "Walk": {
+    "frames": [
+     2,
+     33
+    ],
+    "fcurves": 609,
+    "wrap": 0.0695,
+    "max_step": 0.1023
+   }
+  },
+  "texture_files": 41
+ }
+}

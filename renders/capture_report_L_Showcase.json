@@ -1,0 +1,10 @@
+{
+ "map": "L_Showcase",
+ "shots": [],
+ "errors": [
+  "editor exited before the capture finished"
+ ],
+ "finished": false,
+ "out_dir": "C:/NPCTest/renders",
+ "missing": []
+}

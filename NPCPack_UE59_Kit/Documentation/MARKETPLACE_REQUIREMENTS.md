@@ -23,3 +23,7 @@ Evidence grades: **[official]** = read on the marketplace's own documentation; *
 | Gallery images >= 1920x1080, < 3 MB | official | Met (7 JPEGs, 0.17-0.33 MB) |
 | "Created with AI" disclosure on publish | secondary (Epic forum announcement, third-party summaries); wording of the trigger ("material portion generated with generative AI") not read on an official policy page | **Owner decision.** The meshes come from deterministic scripts over CC0 data, but an AI agent wrote and ran the scripts; the conservative choice is to disclose |
 | Third-party content rights | official (Fab Distribution License summary seen via secondary) | License evidence in LICENSE_MANIFEST.md; no GPL code in the packages |
+
+## Update, 2 January 2027
+Fab's page was re-read: it still requires no visual defects, a complete product, an overview map, built lighting, no unused assets or redirectors, and unused plugins disabled. A custom set with idle, jump, walk and run still satisfies the Characters rule. The status column above predates the UE 5.9 import; current status is in FINAL_QA_REPORT.md.
+

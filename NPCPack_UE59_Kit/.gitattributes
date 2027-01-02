@@ -1,0 +1,2 @@
+# keep every file byte-identical on all systems, so SHA256SUMS.txt stays valid
+* -text

@@ -1,974 +1,3894 @@
 {
- "Businessman": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.863,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 13774,
-   "tri_faces": 2184,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 554,
-   "uv_layers": 1,
-   "tris": 29732
+ "results": [
+  {
+   "group": "files",
+   "check": "12 characters in manifest",
+   "status": "PASS",
+   "detail": "12"
   },
-  "bones": 60,
-  "materials": 8,
-  "lod_tris": [
-   14866,
-   7432,
-   2972
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0007,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1696,
-    "max_step": 0.302
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0673,
-    "max_step": 0.1022
-   }
+  {
+   "group": "naming",
+   "check": "Businessman: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
   },
-  "texture_files": 40
- },
- "ConstructionWorker": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.865,
-  "zero_area_uv_faces": 3,
-  "topology": {
-   "quads": 12615,
-   "tri_faces": 1965,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 502,
-   "uv_layers": 1,
-   "tris": 27195
+  {
+   "group": "files",
+   "check": "Businessman: all FBX present",
+   "status": "PASS",
+   "detail": ""
   },
-  "bones": 60,
-  "materials": 9,
-  "lod_tris": [
-   13596,
-   6798,
-   2719
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0007,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1762,
-    "max_step": 0.3025
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0735,
-    "max_step": 0.1023
-   }
+  {
+   "group": "skeleton",
+   "check": "Businessman LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
   },
-  "texture_files": 46
- },
- "DeliveryWorker": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.906,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 12646,
-   "tri_faces": 1307,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 284,
-   "uv_layers": 1,
-   "tris": 26599
+  {
+   "group": "weights",
+   "check": "Businessman LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
   },
-  "bones": 60,
-  "materials": 9,
-  "lod_tris": [
-   13298,
-   6649,
-   2658
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0007,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1779,
-    "max_step": 0.3025
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0758,
-    "max_step": 0.1023
-   }
+  {
+   "group": "weights",
+   "check": "Businessman LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
   },
-  "texture_files": 46
- },
- "Doctor": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.922,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 13607,
-   "tri_faces": 1156,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 253,
-   "uv_layers": 1,
-   "tris": 28370
+  {
+   "group": "geometry",
+   "check": "Businessman LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
   },
-  "bones": 60,
-  "materials": 9,
-  "lod_tris": [
-   14185,
-   7091,
-   2830
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0006,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1716,
-    "max_step": 0.3022
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0645,
-    "max_step": 0.1022
-   }
+  {
+   "group": "geometry",
+   "check": "Businessman LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
   },
-  "texture_files": 46
- },
- "FemaleCivilian": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.946,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 13375,
-   "tri_faces": 763,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 158,
-   "uv_layers": 1,
-   "tris": 27513
+  {
+   "group": "geometry",
+   "check": "Businessman LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
   },
-  "bones": 60,
-  "materials": 7,
-  "lod_tris": [
-   13755,
-   6878,
-   2751
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0006,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1681,
-    "max_step": 0.2995
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0639,
-    "max_step": 0.1013
-   }
+  {
+   "group": "uv",
+   "check": "Businessman LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
   },
-  "texture_files": 36
- },
- "MaleCivilian": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.917,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 12053,
-   "tri_faces": 1090,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 261,
-   "uv_layers": 1,
-   "tris": 25196
+  {
+   "group": "uv",
+   "check": "Businessman LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
   },
-  "bones": 60,
-  "materials": 7,
-  "lod_tris": [
-   12597,
-   6299,
-   2518
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0007,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1776,
-    "max_step": 0.3025
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0756,
-    "max_step": 0.1023
-   }
+  {
+   "group": "materials",
+   "check": "Businessman LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Businessman_skin', 'M_Businessman_male_elegantsuit01', 'M_Businessman_shoes03', 'M_Businessman_hair', 'M_Businessman_eyes', 'M_Businessman_Eyebrows', 'M_Businessman_Eyelashes', 'M_Businessman_acc']"
   },
-  "texture_files": 36
- },
- "Mechanic": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.899,
-  "zero_area_uv_faces": 2,
-  "topology": {
-   "quads": 12039,
-   "tri_faces": 1346,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 302,
-   "uv_layers": 1,
-   "tris": 25424
+  {
+   "group": "materials",
+   "check": "Businessman LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
   },
-  "bones": 60,
-  "materials": 8,
-  "lod_tris": [
-   12712,
-   6356,
-   2542
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0007,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1681,
-    "max_step": 0.3024
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0671,
-    "max_step": 0.1023
-   }
+  {
+   "group": "skeleton",
+   "check": "Businessman LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
   },
-  "texture_files": 41
- },
- "Nurse": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.947,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 13778,
-   "tri_faces": 772,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 150,
-   "uv_layers": 1,
-   "tris": 28328
+  {
+   "group": "weights",
+   "check": "Businessman LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
   },
-  "bones": 60,
-  "materials": 8,
-  "lod_tris": [
-   14164,
-   7082,
-   2830
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0006,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1683,
-    "max_step": 0.2989
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0643,
-    "max_step": 0.1011
-   }
+  {
+   "group": "weights",
+   "check": "Businessman LOD1: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
   },
-  "texture_files": 41
- },
- "PoliceOfficer": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.829,
-  "zero_area_uv_faces": 3,
-  "topology": {
-   "quads": 14261,
-   "tri_faces": 2939,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 793,
-   "uv_layers": 1,
-   "tris": 31461
+  {
+   "group": "geometry",
+   "check": "Businessman LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
   },
-  "bones": 60,
-  "materials": 8,
-  "lod_tris": [
-   15727,
-   7864,
-   3131
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0007,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1691,
-    "max_step": 0.3013
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0682,
-    "max_step": 0.1019
-   }
+  {
+   "group": "geometry",
+   "check": "Businessman LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
   },
-  "texture_files": 41
- },
- "SecurityGuard": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.936,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 13521,
-   "tri_faces": 919,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 172,
-   "uv_layers": 1,
-   "tris": 27961
+  {
+   "group": "geometry",
+   "check": "Businessman LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
   },
-  "bones": 60,
-  "materials": 8,
-  "lod_tris": [
-   13980,
-   6989,
-   2788
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0006,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1711,
-    "max_step": 0.2995
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0655,
-    "max_step": 0.1013
-   }
+  {
+   "group": "uv",
+   "check": "Businessman LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
   },
-  "texture_files": 41
- },
- "Shopkeeper": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.937,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 12873,
-   "tri_faces": 862,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 187,
-   "uv_layers": 1,
-   "tris": 26608
+  {
+   "group": "uv",
+   "check": "Businessman LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
   },
-  "bones": 60,
-  "materials": 9,
-  "lod_tris": [
-   13304,
-   6652,
-   2657
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0006,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1695,
-    "max_step": 0.3021
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0634,
-    "max_step": 0.1022
-   }
+  {
+   "group": "materials",
+   "check": "Businessman LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Businessman_skin', 'M_Businessman_male_elegantsuit01', 'M_Businessman_shoes03', 'M_Businessman_hair', 'M_Businessman_eyes', 'M_Businessman_Eyebrows', 'M_Businessman_Eyelashes', 'M_Businessman_acc']"
   },
-  "texture_files": 46
- },
- "StreetVendor": {
-  "errors": [],
-  "warnings": [],
-  "quad_share": 0.895,
-  "zero_area_uv_faces": 1,
-  "topology": {
-   "quads": 10416,
-   "tri_faces": 1226,
-   "ngons": 0,
-   "nonmanifold": 0,
-   "loose": 0,
-   "poles_gt5": 303,
-   "uv_layers": 1,
-   "tris": 22058
+  {
+   "group": "materials",
+   "check": "Businessman LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
   },
-  "bones": 60,
-  "materials": 8,
-  "lod_tris": [
-   11029,
-   5513,
-   2205
-  ],
-  "anims": {
-   "Idle": {
-    "frames": [
-     2,
-     91
-    ],
-    "fcurves": 609,
-    "wrap": 0.0007,
-    "max_step": 0.0018
-   },
-   "Interact": {
-    "frames": [
-     2,
-     77
-    ],
-    "fcurves": 609
-   },
-   "Jump": {
-    "frames": [
-     2,
-     38
-    ],
-    "fcurves": 609
-   },
-   "Run": {
-    "frames": [
-     2,
-     21
-    ],
-    "fcurves": 609,
-    "wrap": 0.1741,
-    "max_step": 0.3024
-   },
-   "TurnLeft90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "TurnRight90": {
-    "frames": [
-     2,
-     32
-    ],
-    "fcurves": 609
-   },
-   "Walk": {
-    "frames": [
-     2,
-     33
-    ],
-    "fcurves": 609,
-    "wrap": 0.0695,
-    "max_step": 0.1023
-   }
+  {
+   "group": "geometry",
+   "check": "Businessman LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "29732->14866"
   },
-  "texture_files": 41
+  {
+   "group": "skeleton",
+   "check": "Businessman LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Businessman LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Businessman LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "Businessman LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Businessman LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Businessman LOD2: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Businessman LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Businessman LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Businessman LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Businessman_skin', 'M_Businessman_male_elegantsuit01', 'M_Businessman_shoes03', 'M_Businessman_hair', 'M_Businessman_eyes', 'M_Businessman_Eyebrows', 'M_Businessman_Eyelashes', 'M_Businessman_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Businessman LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Businessman LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "14866->7432"
+  },
+  {
+   "group": "skeleton",
+   "check": "Businessman LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Businessman LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Businessman LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=7"
+  },
+  {
+   "group": "geometry",
+   "check": "Businessman LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Businessman LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Businessman LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "19"
+  },
+  {
+   "group": "uv",
+   "check": "Businessman LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Businessman LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Businessman LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Businessman_skin', 'M_Businessman_male_elegantsuit01', 'M_Businessman_shoes03', 'M_Businessman_hair', 'M_Businessman_eyes', 'M_Businessman_Eyebrows', 'M_Businessman_Eyelashes', 'M_Businessman_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Businessman LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Businessman LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "7432->2972"
+  },
+  {
+   "group": "animation",
+   "check": "A_Businessman_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Businessman_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Businessman_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Businessman_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Businessman_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Businessman_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Businessman_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "ConstructionWorker: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "ConstructionWorker: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "ConstructionWorker LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "ConstructionWorker LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "ConstructionWorker LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "ConstructionWorker LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "ConstructionWorker LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "ConstructionWorker LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_ConstructionWorker_skin', 'M_ConstructionWorker_male_worksuit01', 'M_ConstructionWorker_shoes01', 'M_ConstructionWorker_hair', 'M_ConstructionWorker_eyes', 'M_ConstructionWorker_Eyebrows', 'M_ConstructionWorker_Eyelashes', 'M_ConstructionWorker_vest', 'M_ConstructionWorker_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "ConstructionWorker LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "ConstructionWorker LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "ConstructionWorker LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "ConstructionWorker LOD1: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD1: no loose vertices",
+   "status": "WARN",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "ConstructionWorker LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "ConstructionWorker LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "ConstructionWorker LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_ConstructionWorker_skin', 'M_ConstructionWorker_male_worksuit01', 'M_ConstructionWorker_shoes01', 'M_ConstructionWorker_hair', 'M_ConstructionWorker_eyes', 'M_ConstructionWorker_Eyebrows', 'M_ConstructionWorker_Eyelashes', 'M_ConstructionWorker_vest', 'M_ConstructionWorker_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "ConstructionWorker LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "29461->15026"
+  },
+  {
+   "group": "skeleton",
+   "check": "ConstructionWorker LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "ConstructionWorker LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "ConstructionWorker LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD2: no loose vertices",
+   "status": "WARN",
+   "detail": "6"
+  },
+  {
+   "group": "uv",
+   "check": "ConstructionWorker LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "ConstructionWorker LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "ConstructionWorker LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_ConstructionWorker_skin', 'M_ConstructionWorker_male_worksuit01', 'M_ConstructionWorker_shoes01', 'M_ConstructionWorker_hair', 'M_ConstructionWorker_eyes', 'M_ConstructionWorker_Eyebrows', 'M_ConstructionWorker_Eyelashes', 'M_ConstructionWorker_vest', 'M_ConstructionWorker_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "ConstructionWorker LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "15026->7384"
+  },
+  {
+   "group": "skeleton",
+   "check": "ConstructionWorker LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "ConstructionWorker LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "ConstructionWorker LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "26"
+  },
+  {
+   "group": "uv",
+   "check": "ConstructionWorker LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "ConstructionWorker LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "ConstructionWorker LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_ConstructionWorker_skin', 'M_ConstructionWorker_male_worksuit01', 'M_ConstructionWorker_shoes01', 'M_ConstructionWorker_hair', 'M_ConstructionWorker_eyes', 'M_ConstructionWorker_Eyebrows', 'M_ConstructionWorker_Eyelashes', 'M_ConstructionWorker_vest', 'M_ConstructionWorker_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "ConstructionWorker LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "ConstructionWorker LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "7384->3187"
+  },
+  {
+   "group": "animation",
+   "check": "A_ConstructionWorker_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_ConstructionWorker_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_ConstructionWorker_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_ConstructionWorker_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_ConstructionWorker_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_ConstructionWorker_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_ConstructionWorker_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "DeliveryWorker: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "DeliveryWorker: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "DeliveryWorker LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "DeliveryWorker LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "DeliveryWorker LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "DeliveryWorker LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "DeliveryWorker LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "DeliveryWorker LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_DeliveryWorker_skin', 'M_DeliveryWorker_male_casualsuit06', 'M_DeliveryWorker_shoes05', 'M_DeliveryWorker_hair', 'M_DeliveryWorker_eyes', 'M_DeliveryWorker_Eyebrows', 'M_DeliveryWorker_Eyelashes', 'M_DeliveryWorker_acc', 'M_DeliveryWorker_backpack']"
+  },
+  {
+   "group": "materials",
+   "check": "DeliveryWorker LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "DeliveryWorker LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "DeliveryWorker LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "DeliveryWorker LOD1: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "DeliveryWorker LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "DeliveryWorker LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "DeliveryWorker LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_DeliveryWorker_skin', 'M_DeliveryWorker_male_casualsuit06', 'M_DeliveryWorker_shoes05', 'M_DeliveryWorker_hair', 'M_DeliveryWorker_eyes', 'M_DeliveryWorker_Eyebrows', 'M_DeliveryWorker_Eyelashes', 'M_DeliveryWorker_acc', 'M_DeliveryWorker_backpack']"
+  },
+  {
+   "group": "materials",
+   "check": "DeliveryWorker LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "29293->14370"
+  },
+  {
+   "group": "skeleton",
+   "check": "DeliveryWorker LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "DeliveryWorker LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "DeliveryWorker LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD2: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "DeliveryWorker LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "DeliveryWorker LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "DeliveryWorker LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_DeliveryWorker_skin', 'M_DeliveryWorker_male_casualsuit06', 'M_DeliveryWorker_shoes05', 'M_DeliveryWorker_hair', 'M_DeliveryWorker_eyes', 'M_DeliveryWorker_Eyebrows', 'M_DeliveryWorker_Eyelashes', 'M_DeliveryWorker_acc', 'M_DeliveryWorker_backpack']"
+  },
+  {
+   "group": "materials",
+   "check": "DeliveryWorker LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "14370->7236"
+  },
+  {
+   "group": "skeleton",
+   "check": "DeliveryWorker LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "DeliveryWorker LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "DeliveryWorker LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD3: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "DeliveryWorker LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "DeliveryWorker LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "DeliveryWorker LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_DeliveryWorker_skin', 'M_DeliveryWorker_male_casualsuit06', 'M_DeliveryWorker_shoes05', 'M_DeliveryWorker_hair', 'M_DeliveryWorker_eyes', 'M_DeliveryWorker_Eyebrows', 'M_DeliveryWorker_Eyelashes', 'M_DeliveryWorker_acc', 'M_DeliveryWorker_backpack']"
+  },
+  {
+   "group": "materials",
+   "check": "DeliveryWorker LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "DeliveryWorker LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "7236->3017"
+  },
+  {
+   "group": "animation",
+   "check": "A_DeliveryWorker_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_DeliveryWorker_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_DeliveryWorker_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_DeliveryWorker_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_DeliveryWorker_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_DeliveryWorker_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_DeliveryWorker_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "Doctor: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "Doctor: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "Doctor LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Doctor LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Doctor LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Doctor LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Doctor LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Doctor LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Doctor_skin', 'M_Doctor_female_elegantsuit01', 'M_Doctor_shoes04', 'M_Doctor_hair', 'M_Doctor_eyes', 'M_Doctor_Eyebrows', 'M_Doctor_Eyelashes', 'M_Doctor_labcoat', 'M_Doctor_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Doctor LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "Doctor LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Doctor LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Doctor LOD1: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Doctor LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Doctor LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Doctor LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Doctor_skin', 'M_Doctor_female_elegantsuit01', 'M_Doctor_shoes04', 'M_Doctor_hair', 'M_Doctor_eyes', 'M_Doctor_Eyebrows', 'M_Doctor_Eyelashes', 'M_Doctor_labcoat', 'M_Doctor_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Doctor LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "28370->14185"
+  },
+  {
+   "group": "skeleton",
+   "check": "Doctor LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Doctor LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Doctor LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD2: no loose vertices",
+   "status": "WARN",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Doctor LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Doctor LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Doctor LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Doctor_skin', 'M_Doctor_female_elegantsuit01', 'M_Doctor_shoes04', 'M_Doctor_hair', 'M_Doctor_eyes', 'M_Doctor_Eyebrows', 'M_Doctor_Eyelashes', 'M_Doctor_labcoat', 'M_Doctor_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Doctor LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "14185->7091"
+  },
+  {
+   "group": "skeleton",
+   "check": "Doctor LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Doctor LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Doctor LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "3"
+  },
+  {
+   "group": "uv",
+   "check": "Doctor LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Doctor LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Doctor LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Doctor_skin', 'M_Doctor_female_elegantsuit01', 'M_Doctor_shoes04', 'M_Doctor_hair', 'M_Doctor_eyes', 'M_Doctor_Eyebrows', 'M_Doctor_Eyelashes', 'M_Doctor_labcoat', 'M_Doctor_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Doctor LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Doctor LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "7091->2830"
+  },
+  {
+   "group": "animation",
+   "check": "A_Doctor_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Doctor_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Doctor_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Doctor_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Doctor_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Doctor_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Doctor_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "FemaleCivilian: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "FemaleCivilian: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "FemaleCivilian LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "FemaleCivilian LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "FemaleCivilian LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "FemaleCivilian LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "FemaleCivilian LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "FemaleCivilian LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_FemaleCivilian_skin', 'M_FemaleCivilian_female_casualsuit01', 'M_FemaleCivilian_shoes06', 'M_FemaleCivilian_hair', 'M_FemaleCivilian_eyes', 'M_FemaleCivilian_Eyebrows', 'M_FemaleCivilian_Eyelashes']"
+  },
+  {
+   "group": "materials",
+   "check": "FemaleCivilian LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "FemaleCivilian LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "FemaleCivilian LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "FemaleCivilian LOD1: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "FemaleCivilian LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "FemaleCivilian LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "FemaleCivilian LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_FemaleCivilian_skin', 'M_FemaleCivilian_female_casualsuit01', 'M_FemaleCivilian_shoes06', 'M_FemaleCivilian_hair', 'M_FemaleCivilian_eyes', 'M_FemaleCivilian_Eyebrows', 'M_FemaleCivilian_Eyelashes']"
+  },
+  {
+   "group": "materials",
+   "check": "FemaleCivilian LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "27513->13755"
+  },
+  {
+   "group": "skeleton",
+   "check": "FemaleCivilian LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "FemaleCivilian LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "FemaleCivilian LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD2: no loose vertices",
+   "status": "WARN",
+   "detail": "24"
+  },
+  {
+   "group": "uv",
+   "check": "FemaleCivilian LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "FemaleCivilian LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "FemaleCivilian LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_FemaleCivilian_skin', 'M_FemaleCivilian_female_casualsuit01', 'M_FemaleCivilian_shoes06', 'M_FemaleCivilian_hair', 'M_FemaleCivilian_eyes', 'M_FemaleCivilian_Eyebrows', 'M_FemaleCivilian_Eyelashes']"
+  },
+  {
+   "group": "materials",
+   "check": "FemaleCivilian LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "13755->6878"
+  },
+  {
+   "group": "skeleton",
+   "check": "FemaleCivilian LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "FemaleCivilian LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "FemaleCivilian LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=7"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "336"
+  },
+  {
+   "group": "uv",
+   "check": "FemaleCivilian LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "FemaleCivilian LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "FemaleCivilian LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_FemaleCivilian_skin', 'M_FemaleCivilian_female_casualsuit01', 'M_FemaleCivilian_shoes06', 'M_FemaleCivilian_hair', 'M_FemaleCivilian_eyes', 'M_FemaleCivilian_Eyebrows', 'M_FemaleCivilian_Eyelashes']"
+  },
+  {
+   "group": "materials",
+   "check": "FemaleCivilian LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "FemaleCivilian LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "6878->2751"
+  },
+  {
+   "group": "animation",
+   "check": "A_FemaleCivilian_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_FemaleCivilian_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_FemaleCivilian_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_FemaleCivilian_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_FemaleCivilian_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_FemaleCivilian_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_FemaleCivilian_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "MaleCivilian: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "MaleCivilian: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "MaleCivilian LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "MaleCivilian LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "MaleCivilian LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "MaleCivilian LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "MaleCivilian LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "MaleCivilian LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_MaleCivilian_skin', 'M_MaleCivilian_male_casualsuit05', 'M_MaleCivilian_shoes05', 'M_MaleCivilian_hair', 'M_MaleCivilian_eyes', 'M_MaleCivilian_Eyebrows', 'M_MaleCivilian_Eyelashes']"
+  },
+  {
+   "group": "materials",
+   "check": "MaleCivilian LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "MaleCivilian LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "MaleCivilian LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "MaleCivilian LOD1: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "MaleCivilian LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "MaleCivilian LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "MaleCivilian LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_MaleCivilian_skin', 'M_MaleCivilian_male_casualsuit05', 'M_MaleCivilian_shoes05', 'M_MaleCivilian_hair', 'M_MaleCivilian_eyes', 'M_MaleCivilian_Eyebrows', 'M_MaleCivilian_Eyelashes']"
+  },
+  {
+   "group": "materials",
+   "check": "MaleCivilian LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "25196->12597"
+  },
+  {
+   "group": "skeleton",
+   "check": "MaleCivilian LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "MaleCivilian LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "MaleCivilian LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD2: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "MaleCivilian LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "MaleCivilian LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "MaleCivilian LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_MaleCivilian_skin', 'M_MaleCivilian_male_casualsuit05', 'M_MaleCivilian_shoes05', 'M_MaleCivilian_hair', 'M_MaleCivilian_eyes', 'M_MaleCivilian_Eyebrows', 'M_MaleCivilian_Eyelashes']"
+  },
+  {
+   "group": "materials",
+   "check": "MaleCivilian LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "12597->6299"
+  },
+  {
+   "group": "skeleton",
+   "check": "MaleCivilian LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "MaleCivilian LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "MaleCivilian LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=7"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "MaleCivilian LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "MaleCivilian LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "MaleCivilian LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_MaleCivilian_skin', 'M_MaleCivilian_male_casualsuit05', 'M_MaleCivilian_shoes05', 'M_MaleCivilian_hair', 'M_MaleCivilian_eyes', 'M_MaleCivilian_Eyebrows', 'M_MaleCivilian_Eyelashes']"
+  },
+  {
+   "group": "materials",
+   "check": "MaleCivilian LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "MaleCivilian LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "6299->2518"
+  },
+  {
+   "group": "animation",
+   "check": "A_MaleCivilian_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_MaleCivilian_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_MaleCivilian_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_MaleCivilian_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_MaleCivilian_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_MaleCivilian_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_MaleCivilian_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "Mechanic: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "Mechanic: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "Mechanic LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Mechanic LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Mechanic LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Mechanic LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Mechanic LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Mechanic LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Mechanic_skin', 'M_Mechanic_male_worksuit01', 'M_Mechanic_shoes02', 'M_Mechanic_hair', 'M_Mechanic_eyes', 'M_Mechanic_Eyebrows', 'M_Mechanic_Eyelashes', 'M_Mechanic_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Mechanic LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "Mechanic LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Mechanic LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Mechanic LOD1: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Mechanic LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Mechanic LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Mechanic LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Mechanic_skin', 'M_Mechanic_male_worksuit01', 'M_Mechanic_shoes02', 'M_Mechanic_hair', 'M_Mechanic_eyes', 'M_Mechanic_Eyebrows', 'M_Mechanic_Eyelashes', 'M_Mechanic_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Mechanic LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "27698->14176"
+  },
+  {
+   "group": "skeleton",
+   "check": "Mechanic LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Mechanic LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Mechanic LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD2: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Mechanic LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Mechanic LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Mechanic LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Mechanic_skin', 'M_Mechanic_male_worksuit01', 'M_Mechanic_shoes02', 'M_Mechanic_hair', 'M_Mechanic_eyes', 'M_Mechanic_Eyebrows', 'M_Mechanic_Eyelashes', 'M_Mechanic_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Mechanic LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "14176->6645"
+  },
+  {
+   "group": "skeleton",
+   "check": "Mechanic LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Mechanic LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Mechanic LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "11"
+  },
+  {
+   "group": "uv",
+   "check": "Mechanic LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Mechanic LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Mechanic LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Mechanic_skin', 'M_Mechanic_male_worksuit01', 'M_Mechanic_shoes02', 'M_Mechanic_hair', 'M_Mechanic_eyes', 'M_Mechanic_Eyebrows', 'M_Mechanic_Eyelashes', 'M_Mechanic_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Mechanic LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Mechanic LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "6645->2784"
+  },
+  {
+   "group": "animation",
+   "check": "A_Mechanic_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Mechanic_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Mechanic_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Mechanic_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Mechanic_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Mechanic_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Mechanic_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "Nurse: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "Nurse: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "Nurse LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Nurse LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Nurse LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Nurse LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Nurse LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Nurse LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Nurse_skin', 'M_Nurse_female_casualsuit01', 'M_Nurse_shoes06', 'M_Nurse_hair', 'M_Nurse_eyes', 'M_Nurse_Eyebrows', 'M_Nurse_Eyelashes', 'M_Nurse_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Nurse LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "Nurse LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Nurse LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Nurse LOD1: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Nurse LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Nurse LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Nurse LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Nurse_skin', 'M_Nurse_female_casualsuit01', 'M_Nurse_shoes06', 'M_Nurse_hair', 'M_Nurse_eyes', 'M_Nurse_Eyebrows', 'M_Nurse_Eyelashes', 'M_Nurse_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Nurse LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "28328->14164"
+  },
+  {
+   "group": "skeleton",
+   "check": "Nurse LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Nurse LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Nurse LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD2: no loose vertices",
+   "status": "WARN",
+   "detail": "7"
+  },
+  {
+   "group": "uv",
+   "check": "Nurse LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Nurse LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Nurse LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Nurse_skin', 'M_Nurse_female_casualsuit01', 'M_Nurse_shoes06', 'M_Nurse_hair', 'M_Nurse_eyes', 'M_Nurse_Eyebrows', 'M_Nurse_Eyelashes', 'M_Nurse_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Nurse LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "14164->7082"
+  },
+  {
+   "group": "skeleton",
+   "check": "Nurse LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Nurse LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Nurse LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "105"
+  },
+  {
+   "group": "uv",
+   "check": "Nurse LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Nurse LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Nurse LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Nurse_skin', 'M_Nurse_female_casualsuit01', 'M_Nurse_shoes06', 'M_Nurse_hair', 'M_Nurse_eyes', 'M_Nurse_Eyebrows', 'M_Nurse_Eyelashes', 'M_Nurse_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Nurse LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Nurse LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "7082->2830"
+  },
+  {
+   "group": "animation",
+   "check": "A_Nurse_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Nurse_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Nurse_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Nurse_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Nurse_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Nurse_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Nurse_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "PoliceOfficer: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "PoliceOfficer: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "PoliceOfficer LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "PoliceOfficer LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "PoliceOfficer LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "PoliceOfficer LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "PoliceOfficer LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "PoliceOfficer LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_PoliceOfficer_skin', 'M_PoliceOfficer_male_casualsuit01', 'M_PoliceOfficer_shoes03', 'M_PoliceOfficer_hair', 'M_PoliceOfficer_eyes', 'M_PoliceOfficer_Eyebrows', 'M_PoliceOfficer_Eyelashes', 'M_PoliceOfficer_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "PoliceOfficer LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "PoliceOfficer LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "PoliceOfficer LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "PoliceOfficer LOD1: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "PoliceOfficer LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "PoliceOfficer LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "PoliceOfficer LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_PoliceOfficer_skin', 'M_PoliceOfficer_male_casualsuit01', 'M_PoliceOfficer_shoes03', 'M_PoliceOfficer_hair', 'M_PoliceOfficer_eyes', 'M_PoliceOfficer_Eyebrows', 'M_PoliceOfficer_Eyelashes', 'M_PoliceOfficer_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "PoliceOfficer LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "33715->17587"
+  },
+  {
+   "group": "skeleton",
+   "check": "PoliceOfficer LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "PoliceOfficer LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "PoliceOfficer LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD2: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "PoliceOfficer LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "PoliceOfficer LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "PoliceOfficer LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_PoliceOfficer_skin', 'M_PoliceOfficer_male_casualsuit01', 'M_PoliceOfficer_shoes03', 'M_PoliceOfficer_hair', 'M_PoliceOfficer_eyes', 'M_PoliceOfficer_Eyebrows', 'M_PoliceOfficer_Eyelashes', 'M_PoliceOfficer_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "PoliceOfficer LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "17587->8807"
+  },
+  {
+   "group": "skeleton",
+   "check": "PoliceOfficer LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "PoliceOfficer LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "PoliceOfficer LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "9"
+  },
+  {
+   "group": "uv",
+   "check": "PoliceOfficer LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "PoliceOfficer LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "PoliceOfficer LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_PoliceOfficer_skin', 'M_PoliceOfficer_male_casualsuit01', 'M_PoliceOfficer_shoes03', 'M_PoliceOfficer_hair', 'M_PoliceOfficer_eyes', 'M_PoliceOfficer_Eyebrows', 'M_PoliceOfficer_Eyelashes', 'M_PoliceOfficer_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "PoliceOfficer LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "PoliceOfficer LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "8807->3915"
+  },
+  {
+   "group": "animation",
+   "check": "A_PoliceOfficer_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_PoliceOfficer_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_PoliceOfficer_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_PoliceOfficer_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_PoliceOfficer_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_PoliceOfficer_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_PoliceOfficer_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "SecurityGuard: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "SecurityGuard: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "SecurityGuard LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "SecurityGuard LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "SecurityGuard LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "SecurityGuard LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "SecurityGuard LOD0: no collapsed UV faces",
+   "status": "WARN",
+   "detail": "2"
+  },
+  {
+   "group": "materials",
+   "check": "SecurityGuard LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_SecurityGuard_skin', 'M_SecurityGuard_female_casualsuit01', 'M_SecurityGuard_shoes04', 'M_SecurityGuard_hair', 'M_SecurityGuard_eyes', 'M_SecurityGuard_Eyebrows', 'M_SecurityGuard_Eyelashes', 'M_SecurityGuard_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "SecurityGuard LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "SecurityGuard LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "SecurityGuard LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "SecurityGuard LOD1: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "SecurityGuard LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "SecurityGuard LOD1: no collapsed UV faces",
+   "status": "WARN",
+   "detail": "2"
+  },
+  {
+   "group": "materials",
+   "check": "SecurityGuard LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_SecurityGuard_skin', 'M_SecurityGuard_female_casualsuit01', 'M_SecurityGuard_shoes04', 'M_SecurityGuard_hair', 'M_SecurityGuard_eyes', 'M_SecurityGuard_Eyebrows', 'M_SecurityGuard_Eyelashes', 'M_SecurityGuard_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "SecurityGuard LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "30487->15554"
+  },
+  {
+   "group": "skeleton",
+   "check": "SecurityGuard LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "SecurityGuard LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "SecurityGuard LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD2: no loose vertices",
+   "status": "WARN",
+   "detail": "9"
+  },
+  {
+   "group": "uv",
+   "check": "SecurityGuard LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "SecurityGuard LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "SecurityGuard LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_SecurityGuard_skin', 'M_SecurityGuard_female_casualsuit01', 'M_SecurityGuard_shoes04', 'M_SecurityGuard_hair', 'M_SecurityGuard_eyes', 'M_SecurityGuard_Eyebrows', 'M_SecurityGuard_Eyelashes', 'M_SecurityGuard_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "SecurityGuard LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "15554->7656"
+  },
+  {
+   "group": "skeleton",
+   "check": "SecurityGuard LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "SecurityGuard LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "SecurityGuard LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "87"
+  },
+  {
+   "group": "uv",
+   "check": "SecurityGuard LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "SecurityGuard LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "SecurityGuard LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_SecurityGuard_skin', 'M_SecurityGuard_female_casualsuit01', 'M_SecurityGuard_shoes04', 'M_SecurityGuard_hair', 'M_SecurityGuard_eyes', 'M_SecurityGuard_Eyebrows', 'M_SecurityGuard_Eyelashes', 'M_SecurityGuard_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "SecurityGuard LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "SecurityGuard LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "7656->3489"
+  },
+  {
+   "group": "animation",
+   "check": "A_SecurityGuard_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_SecurityGuard_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_SecurityGuard_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_SecurityGuard_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_SecurityGuard_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_SecurityGuard_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_SecurityGuard_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "Shopkeeper: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "Shopkeeper: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "Shopkeeper LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Shopkeeper LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Shopkeeper LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Shopkeeper LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Shopkeeper LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Shopkeeper LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Shopkeeper_skin', 'M_Shopkeeper_female_casualsuit01', 'M_Shopkeeper_shoes01', 'M_Shopkeeper_hair', 'M_Shopkeeper_eyes', 'M_Shopkeeper_Eyebrows', 'M_Shopkeeper_Eyelashes', 'M_Shopkeeper_apron', 'M_Shopkeeper_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Shopkeeper LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "Shopkeeper LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Shopkeeper LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Shopkeeper LOD1: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Shopkeeper LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Shopkeeper LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Shopkeeper LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Shopkeeper_skin', 'M_Shopkeeper_female_casualsuit01', 'M_Shopkeeper_shoes01', 'M_Shopkeeper_hair', 'M_Shopkeeper_eyes', 'M_Shopkeeper_Eyebrows', 'M_Shopkeeper_Eyelashes', 'M_Shopkeeper_apron', 'M_Shopkeeper_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Shopkeeper LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "29505->14915"
+  },
+  {
+   "group": "skeleton",
+   "check": "Shopkeeper LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Shopkeeper LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Shopkeeper LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD2: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "Shopkeeper LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Shopkeeper LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Shopkeeper LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Shopkeeper_skin', 'M_Shopkeeper_female_casualsuit01', 'M_Shopkeeper_shoes01', 'M_Shopkeeper_hair', 'M_Shopkeeper_eyes', 'M_Shopkeeper_Eyebrows', 'M_Shopkeeper_Eyelashes', 'M_Shopkeeper_apron', 'M_Shopkeeper_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Shopkeeper LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "14915->7270"
+  },
+  {
+   "group": "skeleton",
+   "check": "Shopkeeper LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "Shopkeeper LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "Shopkeeper LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=7"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "36"
+  },
+  {
+   "group": "uv",
+   "check": "Shopkeeper LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "Shopkeeper LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "Shopkeeper LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_Shopkeeper_skin', 'M_Shopkeeper_female_casualsuit01', 'M_Shopkeeper_shoes01', 'M_Shopkeeper_hair', 'M_Shopkeeper_eyes', 'M_Shopkeeper_Eyebrows', 'M_Shopkeeper_Eyelashes', 'M_Shopkeeper_apron', 'M_Shopkeeper_acc']"
+  },
+  {
+   "group": "materials",
+   "check": "Shopkeeper LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "Shopkeeper LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "7270->3017"
+  },
+  {
+   "group": "animation",
+   "check": "A_Shopkeeper_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Shopkeeper_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Shopkeeper_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Shopkeeper_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Shopkeeper_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Shopkeeper_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_Shopkeeper_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "naming",
+   "check": "StreetVendor: SK_/A_ naming, 3 LODs, 7 clips",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "StreetVendor: all FBX present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "StreetVendor LOD0: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "StreetVendor LOD0: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "StreetVendor LOD0: at most 4 influences",
+   "status": "PASS",
+   "detail": "max=4"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD0: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD0: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD0: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "StreetVendor LOD0: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "StreetVendor LOD0: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "StreetVendor LOD0: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_StreetVendor_skin', 'M_StreetVendor_male_casualsuit03', 'M_StreetVendor_fedora01', 'M_StreetVendor_shoes02', 'M_StreetVendor_eyes', 'M_StreetVendor_Eyebrows', 'M_StreetVendor_Eyelashes', 'M_StreetVendor_apron']"
+  },
+  {
+   "group": "materials",
+   "check": "StreetVendor LOD0: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "skeleton",
+   "check": "StreetVendor LOD1: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "StreetVendor LOD1: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "StreetVendor LOD1: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=5"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD1: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD1: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD1: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "StreetVendor LOD1: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "StreetVendor LOD1: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "StreetVendor LOD1: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_StreetVendor_skin', 'M_StreetVendor_male_casualsuit03', 'M_StreetVendor_fedora01', 'M_StreetVendor_shoes02', 'M_StreetVendor_eyes', 'M_StreetVendor_Eyebrows', 'M_StreetVendor_Eyelashes', 'M_StreetVendor_apron']"
+  },
+  {
+   "group": "materials",
+   "check": "StreetVendor LOD1: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD1: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "24980->12665"
+  },
+  {
+   "group": "skeleton",
+   "check": "StreetVendor LOD2: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "StreetVendor LOD2: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "StreetVendor LOD2: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD2: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD2: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD2: no loose vertices",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "uv",
+   "check": "StreetVendor LOD2: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "StreetVendor LOD2: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "StreetVendor LOD2: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_StreetVendor_skin', 'M_StreetVendor_male_casualsuit03', 'M_StreetVendor_fedora01', 'M_StreetVendor_shoes02', 'M_StreetVendor_eyes', 'M_StreetVendor_Eyebrows', 'M_StreetVendor_Eyelashes', 'M_StreetVendor_apron']"
+  },
+  {
+   "group": "materials",
+   "check": "StreetVendor LOD2: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD2: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "12665->6152"
+  },
+  {
+   "group": "skeleton",
+   "check": "StreetVendor LOD3: 60 bones, same hierarchy as all others",
+   "status": "PASS",
+   "detail": "60 bones"
+  },
+  {
+   "group": "weights",
+   "check": "StreetVendor LOD3: every vertex weighted and normalised",
+   "status": "PASS",
+   "detail": "unweighted=0 bad_sum=0"
+  },
+  {
+   "group": "weights",
+   "check": "StreetVendor LOD3: at most 4 influences",
+   "status": "WARN",
+   "detail": "max=6"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD3: no n-gons",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD3: no zero-area faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD3: no loose vertices",
+   "status": "WARN",
+   "detail": "4"
+  },
+  {
+   "group": "uv",
+   "check": "StreetVendor LOD3: one UV layer",
+   "status": "PASS",
+   "detail": "1"
+  },
+  {
+   "group": "uv",
+   "check": "StreetVendor LOD3: no collapsed UV faces",
+   "status": "PASS",
+   "detail": "0"
+  },
+  {
+   "group": "materials",
+   "check": "StreetVendor LOD3: slots exist in manifest",
+   "status": "PASS",
+   "detail": "['M_StreetVendor_skin', 'M_StreetVendor_male_casualsuit03', 'M_StreetVendor_fedora01', 'M_StreetVendor_shoes02', 'M_StreetVendor_eyes', 'M_StreetVendor_Eyebrows', 'M_StreetVendor_Eyelashes', 'M_StreetVendor_apron']"
+  },
+  {
+   "group": "materials",
+   "check": "StreetVendor LOD3: same slots as LOD0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "geometry",
+   "check": "StreetVendor LOD3: fewer triangles than previous LOD",
+   "status": "PASS",
+   "detail": "6152->2567"
+  },
+  {
+   "group": "animation",
+   "check": "A_StreetVendor_Idle.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_StreetVendor_Interact.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_StreetVendor_Jump.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_StreetVendor_Run.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_StreetVendor_TurnLeft90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_StreetVendor_TurnRight90.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "animation",
+   "check": "A_StreetVendor_Walk.fbx: same skeleton, has keys",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "textures",
+   "check": "all manifest textures present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "no FBX outside the manifest",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "textures",
+   "check": "square power-of-two, <= 4096",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "unreal",
+   "check": "no missing /Game references",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "C1",
+   "check": "L_Showcase: NPCs and labels yaw 90, PlayerStart yaw -90",
+   "status": "PASS",
+   "detail": "yaw90=24 pitch90=0 playerstart=1"
+  },
+  {
+   "group": "C1",
+   "check": "L_AnimationGallery: NPCs and labels yaw 90, PlayerStart yaw -90",
+   "status": "PASS",
+   "detail": "yaw90=14 pitch90=0 playerstart=1"
+  },
+  {
+   "group": "C1",
+   "check": "import script names Rotator arguments",
+   "status": "PASS",
+   "detail": ""
+  }
+ ],
+ "stats": {
+  "Businessman": {
+   "LOD0": 29732,
+   "height": 1.997,
+   "quad_share": 86,
+   "LOD1": 14866,
+   "LOD2": 7432,
+   "LOD3": 2972
+  },
+  "ConstructionWorker": {
+   "LOD0": 29461,
+   "height": 1.76,
+   "quad_share": 87,
+   "LOD1": 15026,
+   "LOD2": 7384,
+   "LOD3": 3187
+  },
+  "DeliveryWorker": {
+   "LOD0": 29293,
+   "height": 1.715,
+   "quad_share": 91,
+   "LOD1": 14370,
+   "LOD2": 7236,
+   "LOD3": 3017
+  },
+  "Doctor": {
+   "LOD0": 28370,
+   "height": 1.61,
+   "quad_share": 92,
+   "LOD1": 14185,
+   "LOD2": 7091,
+   "LOD3": 2830
+  },
+  "FemaleCivilian": {
+   "LOD0": 27513,
+   "height": 1.693,
+   "quad_share": 95,
+   "LOD1": 13755,
+   "LOD2": 6878,
+   "LOD3": 2751
+  },
+  "MaleCivilian": {
+   "LOD0": 25196,
+   "height": 1.779,
+   "quad_share": 92,
+   "LOD1": 12597,
+   "LOD2": 6299,
+   "LOD3": 2518
+  },
+  "Mechanic": {
+   "LOD0": 27698,
+   "height": 1.631,
+   "quad_share": 90,
+   "LOD1": 14176,
+   "LOD2": 6645,
+   "LOD3": 2784
+  },
+  "Nurse": {
+   "LOD0": 28328,
+   "height": 1.461,
+   "quad_share": 95,
+   "LOD1": 14164,
+   "LOD2": 7082,
+   "LOD3": 2830
+  },
+  "PoliceOfficer": {
+   "LOD0": 33715,
+   "height": 1.867,
+   "quad_share": 82,
+   "LOD1": 17587,
+   "LOD2": 8807,
+   "LOD3": 3915
+  },
+  "SecurityGuard": {
+   "LOD0": 30487,
+   "height": 1.619,
+   "quad_share": 93,
+   "LOD1": 15554,
+   "LOD2": 7656,
+   "LOD3": 3489
+  },
+  "Shopkeeper": {
+   "LOD0": 29505,
+   "height": 1.5,
+   "quad_share": 95,
+   "LOD1": 14915,
+   "LOD2": 7270,
+   "LOD3": 3017
+  },
+  "StreetVendor": {
+   "LOD0": 24980,
+   "height": 1.651,
+   "quad_share": 91,
+   "LOD1": 12665,
+   "LOD2": 6152,
+   "LOD3": 2567
+  }
  }
 }

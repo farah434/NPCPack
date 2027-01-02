@@ -214,9 +214,9 @@ def basic_stage(width):
     def floor():
         fl = spawn(unreal.StaticMeshActor, unreal.Vector(0, 0, 0)); fl.set_actor_label("Floor")
         fl.static_mesh_component.set_static_mesh(EAL.load_asset("/Engine/BasicShapes/Plane")); fl.set_actor_scale3d(unreal.Vector(width/100, 12, 1))
-    guarded("floor", floor); guarded("player start", lambda: spawn(unreal.PlayerStart, unreal.Vector(0, 900, 120), unreal.Rotator(0, -90, 0)))
+    guarded("floor", floor); guarded("player start", lambda: spawn(unreal.PlayerStart, unreal.Vector(0, 900, 120), unreal.Rotator(pitch=0, yaw=-90, roll=0)))
 def label(text, loc):
-    t = spawn(unreal.TextRenderActor, loc, unreal.Rotator(0, 90, 0)); t.text_render.set_text(text); t.text_render.set_editor_property("world_size", 14.0)
+    t = spawn(unreal.TextRenderActor, loc, unreal.Rotator(pitch=0, yaw=90, roll=0)); t.text_render.set_text(text); t.text_render.set_editor_property("world_size", 14.0)
 def play(actor, anim):
     comp = actor.get_component_by_class(unreal.SkeletalMeshComponent)
     comp.set_editor_property("animation_mode", unreal.AnimationMode.ANIMATION_SINGLE_NODE)
@@ -226,7 +226,7 @@ def showcase(done):
     new_level(ROOT+"/Maps/L_Showcase"); basic_stage(len(done)*130+400)
     for i, n in enumerate(done):
         x = (i-(len(done)-1)/2)*130; cls = EAL.load_blueprint_class(f"{ROOT}/Characters/{n}/BP_NPC_{n}")
-        if cls: spawn(cls, unreal.Vector(x, 0, 92), unreal.Rotator(0, 90, 0)); guarded(f"label {n}", label, n, unreal.Vector(x, 60, 4))
+        if cls: spawn(cls, unreal.Vector(x, 0, 92), unreal.Rotator(pitch=0, yaw=90, roll=0)); guarded(f"label {n}", label, n, unreal.Vector(x, 60, 4))
     if EAL.does_asset_exist(ROOT+"/Previews/lineup"):                           # preview poster
         spawn_poster(unreal.Vector(0, -420, 220), 1000)
     save_level()
@@ -240,7 +240,7 @@ def gallery(man, who="PoliceOfficer"):
     new_level(ROOT+"/Maps/L_AnimationGallery"); clips = ["Idle", "Walk", "Run", "TurnLeft90", "TurnRight90", "Interact", "Jump"]; basic_stage(len(clips)*150+400)
     cls = EAL.load_blueprint_class(f"{ROOT}/Characters/{who}/BP_NPC_{who}")
     for i, c in enumerate(clips):
-        x = (i-(len(clips)-1)/2)*150; a = spawn(cls, unreal.Vector(x, 0, 92), unreal.Rotator(0, 90, 0)); anim = EAL.load_asset(f"{ROOT}/Characters/{who}/Animations/A_{who}_{c}")
+        x = (i-(len(clips)-1)/2)*150; a = spawn(cls, unreal.Vector(x, 0, 92), unreal.Rotator(pitch=0, yaw=90, roll=0)); anim = EAL.load_asset(f"{ROOT}/Characters/{who}/Animations/A_{who}_{c}")
         if anim: play(a, anim)
         label(c, unreal.Vector(x, 80, 4))
     save_level()
